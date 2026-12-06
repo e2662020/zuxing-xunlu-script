@@ -1,8 +1,9 @@
-# 第三方版权资料 —— 不纳入公开仓库（保留在本地）
+# 第三方版权资料 / 体积过大 —— 不纳入仓库（保留在本地）
 超棒喜剧这样写*.epub
-screenwriting-master/
-地图库/
-.agents/skills/
+/screenwriting-master/
+/地图库/
+/.agents/skills/编剧理论书籍/
+/.agents/skills/screenwriting-master/优秀电影剧本/
 
 # 本地工具缓存与会话状态
 .agent/
